@@ -1,0 +1,16 @@
+openai
+langchain-openai
+sentence-transformers
+langchain-community
+langchain-chroma
+google-generativeai
+python-dotenv
+langchain
+langchain-google-genai
+chromadb
+pypdf
+pdf2image
+pytesseract
+pillow
+rich
+click
